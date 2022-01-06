@@ -75,4 +75,4 @@ If Right And Your Addon Appears Then Congrats!! You Have Made Custom Blocks.
 
 
 If It Did Not Work Look At [[This Example|https://github.com/jasonglenevans/GvbvdxxScriptMakerPage/blob/main/examples/addons/Example%201.js]]
-Also You Can Put This In The URL To Load The Addon From There: https://jasonglenevans.github.io/GvbvdxxScriptMakerPage/Editor/index.html#A=Your URL Goes Here
+Also You Can Put This In The URL To Load The Addon From There: https://jasonglenevans.github.io/GvbvdxxScriptMakerPage/Editor/index.html#A=YourURLGoesHere
